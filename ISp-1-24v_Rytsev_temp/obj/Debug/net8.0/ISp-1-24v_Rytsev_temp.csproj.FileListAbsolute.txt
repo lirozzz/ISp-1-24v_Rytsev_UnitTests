@@ -1,0 +1,11 @@
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\bin\Debug\net8.0\ISp-1-24v_Rytsev_temp.deps.json
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\bin\Debug\net8.0\ISp-1-24v_Rytsev_temp.dll
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\bin\Debug\net8.0\ISp-1-24v_Rytsev_temp.pdb
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\ISp-1-24v_Rytsev_temp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\ISp-1-24v_Rytsev_temp.AssemblyInfoInputs.cache
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\ISp-1-24v_Rytsev_temp.AssemblyInfo.cs
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\ISp-1-24v_Rytsev_temp.csproj.CoreCompileInputs.cache
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\ISp-1-24v_Rytsev_temp.dll
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\refint\ISp-1-24v_Rytsev_temp.dll
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\ISp-1-24v_Rytsev_temp.pdb
+C:\Users\stud7korp2\Desktop\хз\ОАиП работы\ИСПп-1-25в\РаботыWPF\ISp-1-24v_Rytsev_temp\ISp-1-24v_Rytsev_temp\obj\Debug\net8.0\ref\ISp-1-24v_Rytsev_temp.dll

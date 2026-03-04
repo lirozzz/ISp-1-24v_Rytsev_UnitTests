@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\stud7korp2\\Desktop\\\u0445\u0437\\\u041E\u0410\u0438\u041F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0418\u0421\u041F\u043F-1-25\u0432\\\u0420\u0430\u0431\u043E\u0442\u044BWPF\\ISp-1-24v_Rytsev_temp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFEB764-920B-4A68-8247-FF83BA59CDB0}|Tests\\Tests.csproj|c:\\users\\stud7korp2\\desktop\\\u0445\u0437\\\u043E\u0430\u0438\u043F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0438\u0441\u043F\u043F-1-25\u0432\\\u0440\u0430\u0431\u043E\u0442\u044Bwpf\\isp-1-24v_rytsev_temp\\tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFFEB764-920B-4A68-8247-FF83BA59CDB0}|Tests\\Tests.csproj|solutionrelative:tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04C0764F-1088-4394-B082-DDD60AA676D5}|ISp-1-24v_Rytsev_temp\\ISp-1-24v_Rytsev_temp.csproj|c:\\users\\stud7korp2\\desktop\\\u0445\u0437\\\u043E\u0430\u0438\u043F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0438\u0441\u043F\u043F-1-25\u0432\\\u0440\u0430\u0431\u043E\u0442\u044Bwpf\\isp-1-24v_rytsev_temp\\isp-1-24v_rytsev_temp\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04C0764F-1088-4394-B082-DDD60AA676D5}|ISp-1-24v_Rytsev_temp\\ISp-1-24v_Rytsev_temp.csproj|solutionrelative:isp-1-24v_rytsev_temp\\temperature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFFEB764-920B-4A68-8247-FF83BA59CDB0}|Tests\\Tests.csproj|c:\\users\\stud7korp2\\desktop\\\u0445\u0437\\\u043E\u0430\u0438\u043F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0438\u0441\u043F\u043F-1-25\u0432\\\u0440\u0430\u0431\u043E\u0442\u044Bwpf\\isp-1-24v_rytsev_temp\\tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DFFEB764-920B-4A68-8247-FF83BA59CDB0}|Tests\\Tests.csproj|solutionrelative:tests\\tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\stud7korp2\\Desktop\\\u0445\u0437\\\u041E\u0410\u0438\u041F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0418\u0421\u041F\u043F-1-25\u0432\\\u0420\u0430\u0431\u043E\u0442\u044BWPF\\ISp-1-24v_Rytsev_temp\\Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\stud7korp2\\Desktop\\\u0445\u0437\\\u041E\u0410\u0438\u041F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0418\u0421\u041F\u043F-1-25\u0432\\\u0420\u0430\u0431\u043E\u0442\u044BWPF\\ISp-1-24v_Rytsev_temp\\Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Tests\\UnitTest1.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAwwEsBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:50:29.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Temperature.cs",
+              "DocumentMoniker": "C:\\Users\\stud7korp2\\Desktop\\\u0445\u0437\\\u041E\u0410\u0438\u041F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0418\u0421\u041F\u043F-1-25\u0432\\\u0420\u0430\u0431\u043E\u0442\u044BWPF\\ISp-1-24v_Rytsev_temp\\ISp-1-24v_Rytsev_temp\\Temperature.cs",
+              "RelativeDocumentMoniker": "ISp-1-24v_Rytsev_temp\\Temperature.cs",
+              "ToolTip": "C:\\Users\\stud7korp2\\Desktop\\\u0445\u0437\\\u041E\u0410\u0438\u041F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0418\u0421\u041F\u043F-1-25\u0432\\\u0420\u0430\u0431\u043E\u0442\u044BWPF\\ISp-1-24v_Rytsev_temp\\ISp-1-24v_Rytsev_temp\\Temperature.cs",
+              "RelativeToolTip": "ISp-1-24v_Rytsev_temp\\Temperature.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA4wBIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T06:07:43.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tests",
+              "DocumentMoniker": "C:\\Users\\stud7korp2\\Desktop\\\u0445\u0437\\\u041E\u0410\u0438\u041F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0418\u0421\u041F\u043F-1-25\u0432\\\u0420\u0430\u0431\u043E\u0442\u044BWPF\\ISp-1-24v_Rytsev_temp\\Tests\\Tests.csproj",
+              "RelativeDocumentMoniker": "Tests\\Tests.csproj",
+              "ToolTip": "C:\\Users\\stud7korp2\\Desktop\\\u0445\u0437\\\u041E\u0410\u0438\u041F \u0440\u0430\u0431\u043E\u0442\u044B\\\u0418\u0421\u041F\u043F-1-25\u0432\\\u0420\u0430\u0431\u043E\u0442\u044BWPF\\ISp-1-24v_Rytsev_temp\\Tests\\Tests.csproj",
+              "RelativeToolTip": "Tests\\Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-04T05:54:20.475Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

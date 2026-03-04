@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ISp-1-24v_Rytsev_temp/1.0.0": {
+        "runtime": {
+          "ISp-1-24v_Rytsev_temp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ISp-1-24v_Rytsev_temp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
